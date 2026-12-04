@@ -31,6 +31,11 @@ Two live Urdu magazine websites for a Karachi publisher: a 160+ issue adult arch
 
 Case study: [urdu-magazine-wordpress-showcase](https://github.com/shamshadkhalil/urdu-magazine-wordpress-showcase) · Live: [qalandarshaoormonthly.online](https://qalandarshaoormonthly.online) · [bachonkaqalandarshaoor.com](https://bachonkaqalandarshaoor.com)
 
+### VisionMotion AI Studio Website
+A fully custom, hand-built animated website for an AI animation studio: audience-switching hero, live portfolio feed from the WordPress REST API, FAQ assistant, quote-request flow, and a complete SEO and tracking setup.
+
+Case study: [visionmotion-ai-website-showcase](https://github.com/shamshadkhalil/visionmotion-ai-website-showcase) · Live: [visionmotionai.com](https://visionmotionai.com)
+
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
