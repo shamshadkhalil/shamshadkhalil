@@ -6,6 +6,7 @@ I design and build custom web applications, internal tools, and automation syste
 
 ## Services
 
+- **Custom WordPress sites** — Urdu/RTL, membership and subscriptions, speed tuning, and safe bulk-edit tools for large archives
 - **Web apps and dashboards** — practical interfaces for day-to-day operations
 - **FastAPI / Python backends** — APIs, data pipelines, and service layers
 - **CRM and office automation** — tools that replace spreadsheets and manual follow-ups
@@ -18,12 +19,17 @@ I design and build custom web applications, internal tools, and automation syste
 ### Whale Desk
 A trading desk assistant for monitoring market activity, research workflows, and operational alerts in one place.
 
-Client overview: [whale-desk-showcase](https://github.com/shamshadkhalil/whale-desk-showcase) *(private for now — a public demo will follow)*
+Client overview: [whale-desk-showcase](https://github.com/shamshadkhalil/whale-desk-showcase) *(documentation only — source code is private)*
 
 ### Smart Office CRM
 An office CRM and automation portal for leads, follow-ups, and day-to-day operations.
 
-Repository: [smart-office-crm](https://github.com/shamshadkhalil/smart-office-crm) *(coming soon)*
+Repository: [smart-office-crm](https://github.com/shamshadkhalil/smart-office-crm) *(runs locally with sample data)*
+
+### Urdu Magazine Platform on WordPress
+Two live Urdu magazine websites for a Karachi publisher: a 160+ issue adult archive and a 65-issue children's magazine. Custom content types, members-only reading, hand-built animated UI, a Python issue-publishing pipeline, safe bulk-edit tools, and a mobile performance pass.
+
+Case study: [urdu-magazine-wordpress-showcase](https://github.com/shamshadkhalil/urdu-magazine-wordpress-showcase) · Live: [qalandarshaoormonthly.online](https://qalandarshaoormonthly.online) · [bachonkaqalandarshaoor.com](https://bachonkaqalandarshaoor.com)
 
 ## Tech Stack
 
@@ -37,7 +43,7 @@ Repository: [smart-office-crm](https://github.com/shamshadkhalil/smart-office-cr
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-Python · FastAPI · JavaScript · HTML/CSS · SQLite · REST APIs · Linux · Git
+Python · FastAPI · WordPress (custom PHP/REST) · JavaScript · HTML/CSS · SQLite · REST APIs · Linux · Git
 
 ## Contact
 
