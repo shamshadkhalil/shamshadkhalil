@@ -26,6 +26,11 @@ An office CRM and automation portal for leads, follow-ups, and day-to-day operat
 
 Repository: [smart-office-crm](https://github.com/shamshadkhalil/smart-office-crm) *(runs locally with sample data)*
 
+### Office AI ERP
+A centralised, role-based office system for a publishing group, with an AI layer that answers only within each employee's permissions, plus WhatsApp and social automation from the same database.
+
+Client overview: [office-ai-erp-showcase](https://github.com/shamshadkhalil/office-ai-erp-showcase) *(documentation only — in development, source code is private)*
+
 ### Urdu Magazine Platform on WordPress
 Two live Urdu magazine websites for a Karachi publisher: a 160+ issue adult archive and a 65-issue children's magazine. Custom content types, members-only reading, hand-built animated UI, a Python issue-publishing pipeline, safe bulk-edit tools, and a mobile performance pass.
 
