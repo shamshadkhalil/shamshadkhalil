@@ -43,7 +43,7 @@ Case study: [urdu-magazine-wordpress-showcase](https://github.com/shamshadkhalil
 ### VisionMotion AI Studio Website
 A fully custom, hand-built animated website for an AI animation studio: audience-switching hero, live portfolio feed from the WordPress REST API, FAQ assistant, quote-request flow, and a complete SEO and tracking setup.
 
-Case study: [visionmotion-ai-website-showcase](https://github.com/shamshadkhalil/visionmotion-ai-website-showcase) · Live: [visionmotionai.com](https://visionmotionai.com)
+Case study: [visionmotion-ai-website-showcase](https://github.com/shamshadkhalil/visionmotion-ai-website-showcase) · Live: [areebashamshad.com](https://areebashamshad.com) (formerly visionmotionai.com)
 
 ## Tech Stack
 
