@@ -4,7 +4,7 @@
 
 I design and build custom web applications, internal tools, and automation systems for businesses that need reliable software without unnecessary complexity.
 
-**Portfolio:** [shamshadkhalil.github.io](https://shamshadkhalil.github.io)
+**Portfolio:** [shamshadkhalil.dev](https://shamshadkhalil.dev)
 
 ## Services
 
@@ -61,7 +61,7 @@ Python · FastAPI · WordPress (custom PHP/REST) · JavaScript · HTML/CSS · SQ
 
 Available for freelance and contract work.
 
-- **Portfolio:** [shamshadkhalil.github.io](https://shamshadkhalil.github.io)
+- **Portfolio:** [shamshadkhalil.dev](https://shamshadkhalil.dev)
 - **GitHub:** [@shamshadkhalil](https://github.com/shamshadkhalil)
 - **Location:** Pakistan
 
