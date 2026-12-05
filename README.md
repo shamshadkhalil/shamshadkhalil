@@ -6,6 +6,8 @@ I design and build custom web applications, internal tools, and automation syste
 
 **Portfolio:** [shamshadkhalil.dev](https://shamshadkhalil.dev)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shamshad-khalil-7446b1142/)
+
 ## Services
 
 - **Custom WordPress sites** — Urdu/RTL, membership and subscriptions, speed tuning, and safe bulk-edit tools for large archives
@@ -65,6 +67,7 @@ Available for freelance and contract work.
 
 - **Portfolio:** [shamshadkhalil.dev](https://shamshadkhalil.dev)
 - **GitHub:** [@shamshadkhalil](https://github.com/shamshadkhalil)
+- **LinkedIn:** [linkedin.com/in/shamshad-khalil-7446b1142](https://www.linkedin.com/in/shamshad-khalil-7446b1142/)
 - **Location:** Pakistan
 
 ---
