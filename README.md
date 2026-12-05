@@ -45,6 +45,13 @@ A fully custom, hand-built animated website for an AI animation studio: audience
 
 Case study: [visionmotion-ai-website-showcase](https://github.com/shamshadkhalil/visionmotion-ai-website-showcase) · Live: [areebashamshad.com](https://areebashamshad.com) (formerly visionmotionai.com)
 
+## Open-source demos
+
+### LaunchKit: FastAPI + Stripe SaaS starter
+A starter for subscription products, with accounts, plans, Stripe checkout, a customer dashboard and an admin panel. It runs locally with sample data, including a demo mode that does not need a Stripe account.
+
+Repository: [fastapi-stripe-saas-starter](https://github.com/shamshadkhalil/fastapi-stripe-saas-starter)
+
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
