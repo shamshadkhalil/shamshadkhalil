@@ -4,6 +4,8 @@
 
 I design and build custom web applications, internal tools, and automation systems for businesses that need reliable software without unnecessary complexity.
 
+**Portfolio:** [shamshadkhalil.github.io](https://shamshadkhalil.github.io)
+
 ## Services
 
 - **Custom WordPress sites** — Urdu/RTL, membership and subscriptions, speed tuning, and safe bulk-edit tools for large archives
@@ -59,9 +61,8 @@ Python · FastAPI · WordPress (custom PHP/REST) · JavaScript · HTML/CSS · SQ
 
 Available for freelance and contract work.
 
+- **Portfolio:** [shamshadkhalil.github.io](https://shamshadkhalil.github.io)
 - **GitHub:** [@shamshadkhalil](https://github.com/shamshadkhalil)
-- **Email:** `[your email here]`
-- **LinkedIn:** `[your LinkedIn URL here]`
 - **Location:** Pakistan
 
 ---
