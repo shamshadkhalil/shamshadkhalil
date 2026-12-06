@@ -52,6 +52,11 @@ A starter for subscription products, with accounts, plans, Stripe checkout, a cu
 
 Repository: [fastapi-stripe-saas-starter](https://github.com/shamshadkhalil/fastapi-stripe-saas-starter)
 
+### Northside Studio: React + Node appointment booking
+A booking app for salons, clinics and studios, with a services list, weekly calendar, booking flow and an admin dashboard. Double booking is blocked at the database, and the app runs locally with sample data.
+
+Repository: [react-node-appointment-booking](https://github.com/shamshadkhalil/react-node-appointment-booking)
+
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
